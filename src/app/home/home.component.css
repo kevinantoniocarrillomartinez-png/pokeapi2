@@ -1,0 +1,5 @@
+.pokemonImage {     background-size: 150px;     width: 200px;     height: 200px;     margin-left: 50px; 
+} 
+ 
+.content {     position: fixed; /* or absolute */     left: 50%;     width: 300px;     margin-top: 50px;     margin-left: -150px; 
+} 
